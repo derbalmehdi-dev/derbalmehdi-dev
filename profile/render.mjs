@@ -263,7 +263,7 @@ function getAvatarShades(mode) {
   if (mode === 'light') {
     return [p.squares[0], p.squares[0], p.squares[1], p.squares[2], p.squares[3], p.squares[4], p.text];
   }
-  return [p.squares[0], p.squares[0], p.squares[1], p.squares[2], p.squares[3], p.squares[4], '#FFB3B5'];
+  return [p.squares[0], p.squares[0], p.squares[1], p.squares[2], p.squares[3], p.squares[4], '#B3D4FF'];
 }
 
 function renderHeader(mode) {
@@ -564,10 +564,11 @@ function renderStreak(mode) {
 
   // Right metrics sidebar
   const sx = 946;
+  const fmtDays = (n) => `${n} ${n === 1 ? 'day' : 'days'}`;
   const items = [
     { label: 'TOTAL CONTRIBUTIONS', value: `${contrib.total}`, sub: 'past 12 months' },
-    { label: 'LONGEST STREAK', value: `${contrib.longestStreak.count} days`, sub: lsStart ? `${lsStart} → ${lsEnd}` : '—' },
-    { label: 'CURRENT STREAK', value: `${contrib.currentStreak.count} days`, sub: contrib.currentStreak.start ? `${contrib.currentStreak.start} → ${contrib.currentStreak.end}` : '—' },
+    { label: 'LONGEST STREAK', value: fmtDays(contrib.longestStreak.count), sub: lsStart ? `${lsStart} → ${lsEnd}` : '—' },
+    { label: 'CURRENT STREAK', value: fmtDays(contrib.currentStreak.count), sub: contrib.currentStreak.start ? `${contrib.currentStreak.start} → ${contrib.currentStreak.end}` : '—' },
   ];
 
   items.forEach((item, idx) => {

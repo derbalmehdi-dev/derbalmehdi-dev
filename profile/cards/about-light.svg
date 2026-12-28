@@ -18,40 +18,40 @@
       *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
   </style>
-  <rect x="0.75" y="0.75" width="1278.5" height="384.5" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
-  <text x="40" y="48" font-size="13" font-weight="700" fill="#7A5E5A" letter-spacing="1.5">ABOUT  ·  $ git log --graph --oneline</text>
-<line x1="40" y1="64" x2="1240" y2="64" stroke="#EAD3CC" stroke-width="1"/>
-<line x1="56" y1="106" x2="56" y2="314" stroke="#E1141A" stroke-width="2.5" stroke-linecap="round" style="animation: fadeCycle 12s 0.1s ease-in-out infinite"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="384.5" rx="18" fill="#F0F6FC" stroke="#C9DCF0" stroke-width="1.5"/>
+  <text x="40" y="48" font-size="13" font-weight="700" fill="#4A6480" letter-spacing="1.5">ABOUT  ·  $ git log --graph --oneline</text>
+<line x1="40" y1="64" x2="1240" y2="64" stroke="#C9DCF0" stroke-width="1"/>
+<line x1="56" y1="106" x2="56" y2="314" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" style="animation: fadeCycle 12s 0.1s ease-in-out infinite"/>
 <g style="animation: fadeCycle 12s 0.15s ease-in-out infinite">
-<rect x="49" y="99" width="14" height="14" rx="3" fill="#9A0B10" stroke="#FBF3EC" stroke-width="2"/>
-<text x="80" y="111" font-size="14" font-weight="700" fill="#E1141A">523f9e6</text>
-<rect x="150" y="95" width="128" height="22" rx="5" fill="#F1E2DD" stroke="#E1141A" stroke-width="1"/>
-<text x="214" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#E1141A">(HEAD -&gt; main)</text>
-<text x="294" y="111" font-size="15" font-weight="500" fill="#1E0B0C">Building interactive 3D WebGL portfolio &amp; product systems</text>
-<text x="1240" y="111" text-anchor="end" font-size="13" fill="#7A5E5A">today</text>
+<rect x="49" y="99" width="14" height="14" rx="3" fill="#1E3A8A" stroke="#F0F6FC" stroke-width="2"/>
+<text x="80" y="111" font-size="14" font-weight="700" fill="#2563EB">523f9e6</text>
+<rect x="150" y="95" width="128" height="22" rx="5" fill="#E1ECF7" stroke="#2563EB" stroke-width="1"/>
+<text x="214" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#2563EB">(HEAD -&gt; main)</text>
+<text x="294" y="111" font-size="15" font-weight="500" fill="#0A192F">Building interactive 3D WebGL portfolio &amp; product systems</text>
+<text x="1240" y="111" text-anchor="end" font-size="13" fill="#4A6480">today</text>
 </g>
 <g style="animation: fadeCycle 12s 0.29s ease-in-out infinite">
-<rect x="49" y="151" width="14" height="14" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
-<text x="80" y="163" font-size="14" font-weight="700" fill="#E1141A">ae9e34a</text>
-<text x="156" y="163" font-size="15" font-weight="400" fill="#1E0B0C">Refining cross-platform Flutter &amp; Supabase realtime architectures</text>
-<text x="1240" y="163" text-anchor="end" font-size="13" fill="#7A5E5A">this week</text>
+<rect x="49" y="151" width="14" height="14" rx="3" fill="#6EAFF5" stroke="#F0F6FC" stroke-width="2"/>
+<text x="80" y="163" font-size="14" font-weight="700" fill="#2563EB">ae9e34a</text>
+<text x="156" y="163" font-size="15" font-weight="400" fill="#0A192F">Refining cross-platform Flutter &amp; Supabase realtime architectures</text>
+<text x="1240" y="163" text-anchor="end" font-size="13" fill="#4A6480">this week</text>
 </g>
 <g style="animation: fadeCycle 12s 0.43s ease-in-out infinite">
-<rect x="49" y="203" width="14" height="14" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
-<text x="80" y="215" font-size="14" font-weight="700" fill="#E1141A">87ffeb7</text>
-<text x="156" y="215" font-size="15" font-weight="400" fill="#1E0B0C">Shipped Clubify — multi-role sports club management platform</text>
-<text x="1240" y="215" text-anchor="end" font-size="13" fill="#7A5E5A">2026</text>
+<rect x="49" y="203" width="14" height="14" rx="3" fill="#6EAFF5" stroke="#F0F6FC" stroke-width="2"/>
+<text x="80" y="215" font-size="14" font-weight="700" fill="#2563EB">87ffeb7</text>
+<text x="156" y="215" font-size="15" font-weight="400" fill="#0A192F">Shipped Clubify — multi-role sports club management platform</text>
+<text x="1240" y="215" text-anchor="end" font-size="13" fill="#4A6480">2026</text>
 </g>
 <g style="animation: fadeCycle 12s 0.57s ease-in-out infinite">
-<rect x="49" y="255" width="14" height="14" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
-<text x="80" y="267" font-size="14" font-weight="700" fill="#E1141A">cdd5c80</text>
-<text x="156" y="267" font-size="15" font-weight="400" fill="#1E0B0C">Launched Amanati lost-and-found platform with smart matching</text>
-<text x="1240" y="267" text-anchor="end" font-size="13" fill="#7A5E5A">2025</text>
+<rect x="49" y="255" width="14" height="14" rx="3" fill="#6EAFF5" stroke="#F0F6FC" stroke-width="2"/>
+<text x="80" y="267" font-size="14" font-weight="700" fill="#2563EB">cdd5c80</text>
+<text x="156" y="267" font-size="15" font-weight="400" fill="#0A192F">Launched Amanati lost-and-found platform with smart matching</text>
+<text x="1240" y="267" text-anchor="end" font-size="13" fill="#4A6480">2025</text>
 </g>
 <g style="animation: fadeCycle 12s 0.71s ease-in-out infinite">
-<rect x="49" y="307" width="14" height="14" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
-<text x="80" y="319" font-size="14" font-weight="700" fill="#E1141A">6231946</text>
-<text x="156" y="319" font-size="15" font-weight="400" fill="#1E0B0C">Started crafting editorial web experiences &amp; creative code</text>
-<text x="1240" y="319" text-anchor="end" font-size="13" fill="#7A5E5A">2024</text>
+<rect x="49" y="307" width="14" height="14" rx="3" fill="#6EAFF5" stroke="#F0F6FC" stroke-width="2"/>
+<text x="80" y="319" font-size="14" font-weight="700" fill="#2563EB">6231946</text>
+<text x="156" y="319" font-size="15" font-weight="400" fill="#0A192F">Started crafting editorial web experiences &amp; creative code</text>
+<text x="1240" y="319" text-anchor="end" font-size="13" fill="#4A6480">2024</text>
 </g>
 </svg>
