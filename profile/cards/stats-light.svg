@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="340" viewBox="0 0 630 340" role="img" aria-label="GitHub Stats">
+  <title>GitHub Stats</title>
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes popIn {
+      0%, 5% { opacity: 0; transform: scale(0.45); }
+      14%, 84% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.6); }
+    }
+    @keyframes fadeCycle {
+      0%, 8% { opacity: 0; transform: translateY(6px); }
+      18%, 84% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    .cell { transform-box: fill-box; transform-origin: center; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="338.5" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <text x="32" y="44" font-size="13" font-weight="700" fill="#7A5E5A" letter-spacing="1.5">STATS</text>
+<g transform="translate(502, 26)">
+    <rect x="0" y="0" width="96" height="22" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <text x="48" y="14.5" text-anchor="middle" font-size="10" font-weight="600" fill="#7A5E5A">Sample data</text>
+  </g>
+<line x1="32" y1="60" x2="598" y2="60" stroke="#EAD3CC" stroke-width="1"/>
+<rect class="cell" x="52" y="264" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="52" y="246" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="52" y="228" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="52" y="210" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="52" y="192" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.26s ease-in-out infinite"/>
+<rect class="cell" x="52" y="174" width="72" height="14" rx="3" fill="#E1141A" style="animation: popIn 12s 0.30s ease-in-out infinite"/>
+<rect class="cell" x="52" y="156" width="72" height="14" rx="3" fill="#E1141A" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="52" y="138" width="72" height="14" rx="3" fill="#9A0B10" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="52" y="120" width="72" height="14" rx="3" fill="#9A0B10" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="52" y="102" width="72" height="14" rx="3" fill="#9A0B10" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<text x="88" y="92" text-anchor="middle" font-size="18" font-weight="700" fill="#1E0B0C" style="animation: fadeCycle 12s 0.25s ease-in-out infinite">842</text>
+<text x="88" y="304" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E5A">COMMITS</text>
+<rect class="cell" x="164" y="264" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="164" y="246" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="164" y="228" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.28s ease-in-out infinite"/>
+<rect class="cell" x="164" y="210" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="164" y="192" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="164" y="174" width="72" height="14" rx="3" fill="#E1141A" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<text x="200" y="164" text-anchor="middle" font-size="18" font-weight="700" fill="#1E0B0C" style="animation: fadeCycle 12s 0.35s ease-in-out infinite">64</text>
+<text x="200" y="304" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E5A">PRs</text>
+<rect class="cell" x="276" y="264" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.30s ease-in-out infinite"/>
+<rect class="cell" x="276" y="246" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="276" y="228" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="276" y="210" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="276" y="192" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<text x="312" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#1E0B0C" style="animation: fadeCycle 12s 0.45s ease-in-out infinite">38</text>
+<text x="312" y="304" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E5A">ISSUES</text>
+<rect class="cell" x="388" y="264" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="388" y="246" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="388" y="228" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="388" y="210" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="388" y="192" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.56s ease-in-out infinite"/>
+<rect class="cell" x="388" y="174" width="72" height="14" rx="3" fill="#E1141A" style="animation: popIn 12s 0.60s ease-in-out infinite"/>
+<rect class="cell" x="388" y="156" width="72" height="14" rx="3" fill="#E1141A" style="animation: popIn 12s 0.64s ease-in-out infinite"/>
+<text x="424" y="146" text-anchor="middle" font-size="18" font-weight="700" fill="#1E0B0C" style="animation: fadeCycle 12s 0.55s ease-in-out infinite">127</text>
+<text x="424" y="304" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E5A">STARS</text>
+<rect class="cell" x="500" y="264" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="500" y="246" width="72" height="14" rx="3" fill="#F7C6BF" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="500" y="228" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.58s ease-in-out infinite"/>
+<rect class="cell" x="500" y="210" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.62s ease-in-out infinite"/>
+<rect class="cell" x="500" y="192" width="72" height="14" rx="3" fill="#F08A80" style="animation: popIn 12s 0.66s ease-in-out infinite"/>
+<text x="536" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#1E0B0C" style="animation: fadeCycle 12s 0.65s ease-in-out infinite">24</text>
+<text x="536" y="304" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E5A">REPOS</text>
+</svg>

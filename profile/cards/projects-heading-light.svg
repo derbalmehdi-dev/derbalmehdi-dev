@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="68" viewBox="0 0 1280 68" role="img" aria-label="Selected Projects">
+  <title>Selected Projects</title>
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes popIn {
+      0%, 5% { opacity: 0; transform: scale(0.45); }
+      14%, 84% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.6); }
+    }
+    @keyframes fadeCycle {
+      0%, 8% { opacity: 0; transform: translateY(6px); }
+      18%, 84% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    .cell { transform-box: fill-box; transform-origin: center; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="66.5" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="13" font-weight="700" fill="#7A5E5A" letter-spacing="1.5">SELECTED PROJECTS  ·  CLICK ANY CARD TO OPEN</text>
+<rect class="cell" x="1140" y="30" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation: popIn 12s 0.00s ease-in-out infinite"/>
+<rect class="cell" x="1158" y="30" width="12" height="12" rx="2.5" fill="#F7C6BF" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="1176" y="30" width="12" height="12" rx="2.5" fill="#F08A80" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="1194" y="30" width="12" height="12" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="1212" y="30" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="1230" y="30" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+</svg>

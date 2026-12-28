@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="386" viewBox="0 0 1280 386" role="img" aria-label="About — git log">
+  <title>About — git log</title>
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes popIn {
+      0%, 5% { opacity: 0; transform: scale(0.45); }
+      14%, 84% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.6); }
+    }
+    @keyframes fadeCycle {
+      0%, 8% { opacity: 0; transform: translateY(6px); }
+      18%, 84% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    .cell { transform-box: fill-box; transform-origin: center; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="384.5" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <text x="40" y="48" font-size="13" font-weight="700" fill="#A98F8B" letter-spacing="1.5">ABOUT  ·  $ git log --graph --oneline</text>
+<line x1="40" y1="64" x2="1240" y2="64" stroke="#2E1A1C" stroke-width="1"/>
+<line x1="56" y1="106" x2="56" y2="314" stroke="#E1141A" stroke-width="2.5" stroke-linecap="round" style="animation: fadeCycle 12s 0.1s ease-in-out infinite"/>
+<g style="animation: fadeCycle 12s 0.15s ease-in-out infinite">
+<rect x="49" y="99" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#140A0B" stroke-width="2"/>
+<text x="80" y="111" font-size="14" font-weight="700" fill="#E1141A">523f9e6</text>
+<rect x="150" y="95" width="128" height="22" rx="5" fill="#24100F" stroke="#E1141A" stroke-width="1"/>
+<text x="214" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#E1141A">(HEAD -&gt; main)</text>
+<text x="294" y="111" font-size="15" font-weight="500" fill="#FBF3EC">Building interactive 3D WebGL portfolio &amp; product systems</text>
+<text x="1240" y="111" text-anchor="end" font-size="13" fill="#A98F8B">today</text>
+</g>
+<g style="animation: fadeCycle 12s 0.29s ease-in-out infinite">
+<rect x="49" y="151" width="14" height="14" rx="3" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
+<text x="80" y="163" font-size="14" font-weight="700" fill="#E1141A">ae9e34a</text>
+<text x="156" y="163" font-size="15" font-weight="400" fill="#FBF3EC">Refining cross-platform Flutter &amp; Supabase realtime architectures</text>
+<text x="1240" y="163" text-anchor="end" font-size="13" fill="#A98F8B">this week</text>
+</g>
+<g style="animation: fadeCycle 12s 0.43s ease-in-out infinite">
+<rect x="49" y="203" width="14" height="14" rx="3" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
+<text x="80" y="215" font-size="14" font-weight="700" fill="#E1141A">87ffeb7</text>
+<text x="156" y="215" font-size="15" font-weight="400" fill="#FBF3EC">Shipped Clubify — multi-role sports club management platform</text>
+<text x="1240" y="215" text-anchor="end" font-size="13" fill="#A98F8B">2026</text>
+</g>
+<g style="animation: fadeCycle 12s 0.57s ease-in-out infinite">
+<rect x="49" y="255" width="14" height="14" rx="3" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
+<text x="80" y="267" font-size="14" font-weight="700" fill="#E1141A">cdd5c80</text>
+<text x="156" y="267" font-size="15" font-weight="400" fill="#FBF3EC">Launched Amanati lost-and-found platform with smart matching</text>
+<text x="1240" y="267" text-anchor="end" font-size="13" fill="#A98F8B">2025</text>
+</g>
+<g style="animation: fadeCycle 12s 0.71s ease-in-out infinite">
+<rect x="49" y="307" width="14" height="14" rx="3" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
+<text x="80" y="319" font-size="14" font-weight="700" fill="#E1141A">6231946</text>
+<text x="156" y="319" font-size="15" font-weight="400" fill="#FBF3EC">Started crafting editorial web experiences &amp; creative code</text>
+<text x="1240" y="319" text-anchor="end" font-size="13" fill="#A98F8B">2024</text>
+</g>
+</svg>

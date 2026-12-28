@@ -1,0 +1,124 @@
+{
+  "githubUsername": "derbalmehdi-dev",
+  "displayName": "MEHDI",
+  "fullName": "Mehdi Derbal",
+  "role": "Full-stack product engineer & digital architect building web platforms, mobile apps & 3D WebGL experiences",
+  "location": "Jijel & Setif, Algeria",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building interactive 3D WebGL portfolio & product systems",
+      "date": "today"
+    },
+    {
+      "message": "Refining cross-platform Flutter & Supabase realtime architectures",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped Clubify — multi-role sports club management platform",
+      "date": "2026"
+    },
+    {
+      "message": "Launched Amanati lost-and-found platform with smart matching",
+      "date": "2025"
+    },
+    {
+      "message": "Started crafting editorial web experiences & creative code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "GSAP", "icon": "greensock" },
+    { "name": "Framer", "icon": "framer" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Stripe", "icon": "stripe" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "CLUBIFY",
+      "url": "https://www.clubify.online",
+      "description": "Multi-role sports club management platform with athlete rosters, QR attendance tracking, and payment administration.",
+      "language": "Dart",
+      "languageColor": "#0175C2",
+      "tags": ["Flutter", "Supabase", "Next.js"]
+    },
+    {
+      "name": "AMANATI",
+      "url": "https://amanati-ochre.vercel.app",
+      "description": "Digital lost-and-found platform with geo-aware reporting, smart item matching, and realtime chat.",
+      "language": "Dart",
+      "languageColor": "#0175C2",
+      "tags": ["Flutter", "PostGIS", "Realtime"]
+    },
+    {
+      "name": "KAGAMI ART",
+      "url": "https://mehdiderbal.web.app/#/work",
+      "description": "Editorial e-commerce gallery blending scroll-triggered storytelling with a seamless Stripe checkout.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Next.js", "GSAP", "Stripe"]
+    },
+    {
+      "name": "INTERACTION LAB",
+      "url": "https://mehdiderbal.web.app/#/lab",
+      "description": "Playground of creative technology experiments exploring cursor physics, WebGL shaders, and motion systems.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Three.js", "WebGL", "Motion"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "mehdiderbal.web.app",
+      "url": "https://mehdiderbal.web.app",
+      "icon": "firebase"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@derbalmehdi-dev",
+      "url": "https://github.com/derbalmehdi-dev",
+      "icon": "github"
+    },
+    {
+      "label": "WhatsApp",
+      "handle": "+213 663 780 823",
+      "url": "https://wa.me/213663780823",
+      "icon": "whatsapp"
+    },
+    {
+      "label": "Email",
+      "handle": "derbal.meh@gmail.com",
+      "url": "mailto:derbal.meh@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

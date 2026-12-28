@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-label="Contribution Streak">
+  <title>Contribution Streak</title>
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes popIn {
+      0%, 5% { opacity: 0; transform: scale(0.45); }
+      14%, 84% { opacity: 1; transform: scale(1); }
+      94%, 100% { opacity: 0; transform: scale(0.6); }
+    }
+    @keyframes fadeCycle {
+      0%, 8% { opacity: 0; transform: translateY(6px); }
+      18%, 84% { opacity: 1; transform: translateY(0); }
+      94%, 100% { opacity: 0; transform: translateY(-4px); }
+    }
+    .cell { transform-box: fill-box; transform-origin: center; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="248.5" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <text x="40" y="44" font-size="13" font-weight="700" fill="#A98F8B" letter-spacing="1.5">STREAK  ·  LAST 12 MONTHS</text>
+<g transform="translate(1144, 26)">
+    <rect x="0" y="0" width="96" height="22" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+    <text x="48" y="14.5" text-anchor="middle" font-size="10" font-weight="600" fill="#A98F8B">Sample data</text>
+  </g>
+<line x1="40" y1="60" x2="1240" y2="60" stroke="#2E1A1C" stroke-width="1"/>
+<rect class="cell" x="40.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="40.0" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="40.0" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="40.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="40.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="40.0" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="40.0" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.04s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="56.5" y="185.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.05s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="73.0" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.06s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="89.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.07s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="106.0" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.08s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="122.5" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.09s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="139.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.10s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="155.5" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.11s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="172.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.12s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="168.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="188.5" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.13s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="205.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.14s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="221.5" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.15s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="86.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="135.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="238.0" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.16s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="86.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="254.5" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.17s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="168.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="271.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.18s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="287.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.19s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="304.0" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.20s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="168.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="320.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.21s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="337.0" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.22s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="168.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="353.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.23s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="370.0" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.24s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="386.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.25s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.28s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.29s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.31s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.32s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.34s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="168.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.35s ease-in-out infinite"/>
+<rect class="cell" x="403.0" y="185.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.37s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.32s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.33s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.35s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.36s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.38s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="168.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.40s ease-in-out infinite"/>
+<rect class="cell" x="419.5" y="185.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.41s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.36s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.37s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.39s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.40s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.42s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="168.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.43s ease-in-out infinite"/>
+<rect class="cell" x="436.0" y="185.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.45s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.40s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.41s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.43s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.44s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.46s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="168.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.47s ease-in-out infinite"/>
+<rect class="cell" x="452.5" y="185.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.49s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.44s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.45s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.47s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.48s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 1.50s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.30s ease-in-out infinite"/>
+<rect class="cell" x="469.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.30s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="86.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="485.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.31s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="502.0" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.32s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="518.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.33s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="535.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.34s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="135.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="551.5" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.35s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="568.0" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.36s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="584.5" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.37s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="601.0" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.38s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="135.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="617.5" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.39s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="634.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.40s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="650.5" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.41s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="667.0" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.42s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="683.5" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.43s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="700.0" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.44s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="119.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="716.5" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.45s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="168.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="733.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.46s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="102.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="749.5" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.47s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="152.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="168.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="766.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.48s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="86.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="119.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="135.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="782.5" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.49s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="86.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="102.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="135.5" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="152.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="168.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="799.0" y="185.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.50s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="86.0" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="135.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="815.5" y="185.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.51s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="119.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="152.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="168.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="832.0" y="185.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.52s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="86.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="102.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="119.0" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="135.5" width="13" height="13" rx="2.5" fill="#E1141A" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="848.5" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.53s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="86.0" width="13" height="13" rx="2.5" fill="#FF5A5E" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="102.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="152.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="865.0" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.54s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="86.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="102.5" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="119.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="135.5" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="152.0" width="13" height="13" rx="2.5" fill="#9A1218" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="168.5" width="13" height="13" rx="2.5" fill="#24100F" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="185.0" width="13" height="13" rx="2.5" fill="#5A0D12" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<g style="animation: fadeCycle 12s 0.25s ease-in-out infinite">
+<text x="946" y="96" font-size="10" font-weight="700" fill="#A98F8B" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
+<text x="946" y="116" font-size="18" font-weight="700" fill="#FBF3EC">1563</text>
+<text x="1240" y="115" text-anchor="end" font-size="11" fill="#A98F8B">past 12 months</text>
+</g>
+<g style="animation: fadeCycle 12s 0.35s ease-in-out infinite">
+<text x="946" y="144" font-size="10" font-weight="700" fill="#A98F8B" letter-spacing="1">LONGEST STREAK</text>
+<text x="946" y="164" font-size="18" font-weight="700" fill="#E1141A">33 days</text>
+<text x="1240" y="163" text-anchor="end" font-size="11" fill="#A98F8B">2026-06-02 → 2026-07-04</text>
+</g>
+<g style="animation: fadeCycle 12s 0.45s ease-in-out infinite">
+<text x="946" y="192" font-size="10" font-weight="700" fill="#A98F8B" letter-spacing="1">CURRENT STREAK</text>
+<text x="946" y="212" font-size="18" font-weight="700" fill="#FBF3EC">1 days</text>
+<text x="1240" y="211" text-anchor="end" font-size="11" fill="#A98F8B">2026-12-28 → 2026-12-28</text>
+</g>
+</svg>
