@@ -384,6 +384,7 @@
 <rect class="cell" x="881.5" y="119.0" width="13" height="13" rx="2.5" fill="#101B2D" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
 <rect class="cell" x="881.5" y="135.5" width="13" height="13" rx="2.5" fill="#101B2D" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
 <rect class="cell" x="881.5" y="152.0" width="13" height="13" rx="2.5" fill="#101B2D" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
+<rect class="cell" x="881.5" y="168.5" width="13" height="13" rx="2.5" fill="#101B2D" style="animation: popIn 12s 0.55s ease-in-out infinite"/>
 <g style="animation: fadeCycle 12s 0.25s ease-in-out infinite">
 <text x="946" y="96" font-size="10" font-weight="700" fill="#8AA2BE" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
 <text x="946" y="116" font-size="18" font-weight="700" fill="#F0F6FC">60</text>
